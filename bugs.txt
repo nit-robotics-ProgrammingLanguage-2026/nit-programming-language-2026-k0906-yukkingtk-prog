@@ -1,5 +1,4 @@
 aabc
-aaabcabc
 xxaabc
 aaaabc
 aabcaabc
